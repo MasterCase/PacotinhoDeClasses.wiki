@@ -1,7 +1,25 @@
-# Essenciais.class.php
+**Essenciais.class.php**
 
-Função para configurar codificação da página
-@access public 
-@param Integer $tipo 
+<pre><code>
+/**
+*  Função para configurar codificação da página
+*  @access public 
+*  @param Integer $tipo 
+*/
+
+setHeader($tipo);
+</code></pre>
+
+<pre><code>
+/**
+*  Função para configurar codificação da página
+*  @access public 
+*  @param Integer $tipo 
+*/
+
+setHeader($tipo); /* $tipo = 'UTF-8' ou 'ISO'; */
+</code></pre>
+
+
+
  
-**setHeader($tipo)**
