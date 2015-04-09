@@ -5,7 +5,7 @@
 * [GoogleCharts (Gráficos)](https://github.com/MasterCase/PacotinhoDeClasses/wiki/GoogleCharts)
 
 ## JAVASCRIPT
-* Em Construção
+* [CheckAllBox (Plugin Jquery)](https://github.com/MasterCase/PacotinhoDeClasses/wiki/checkAllBox)
 
 ## CSS
 * Em Construção
