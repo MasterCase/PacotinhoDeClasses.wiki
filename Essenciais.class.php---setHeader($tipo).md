@@ -8,7 +8,14 @@
 *  @param string $tipo = ('UTF-8' ou 'ISO')
 */
 
-setHeader("UTF-8");
+/* Require class arquivo */
+require "Essenciais.class.php";
+
+/* Instancia classs */
+$obj = new Essenciais();
+
+/* Run Função */
+$obj->setHeader("UTF-8");
 
 
 
